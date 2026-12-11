@@ -48,6 +48,6 @@
     "gh-pages": "^6.3.0",
     "globals": "^17.13.0",
     "start-server-and-test": "^3.0.13",
-    "vite": "^8.3.3"
+    "vite": "^8.4.2"
   }
 }
